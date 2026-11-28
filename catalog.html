@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, nofollow">
+    <meta name="robots" content="index, follow">
     <meta name="description" content="Полный каталог бенто-тортов с ценами и описаниями. Классические и авторские дизайны, минимализм и яркий декор. Найдите свой идеальный торт для любого события.">
     <meta property="og:title" content="Бенто торты | Каталог">
     <meta property="og:description" content="Каталог бенто-тортов: классика, авторский декор, минимализм. Цены и описания. Выберите торт для подарка или праздника.">
@@ -14,7 +14,6 @@
     <meta property="og:locale" content="ru_RU">
     <title>Бенто торты | Каталог</title>
     <link rel="icon" href="img/icon.ico.png">
-    <link rel="canonical" href="portfolio.html">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/headers.css">
     <link rel="stylesheet" href="css/heroes.css">
@@ -106,19 +105,21 @@
 </head>
 
 <body>
-    <header class="p-3 my-header">
+    <header class="py-3 my-header">
         <div class="container">
             <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
 
-                <a href="index.html" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
-                    <img src="img/icon.ico.png" alt="Логотип" class="logo">
+                <a href="index.html" class="d-flex me-3 align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                    <img src="img/icon.ico.png" alt="Логотип" class="logo" srcset="">
+                    <img src="img/Douceur_cropped.png" alt="Логотип" class="logo" style="width: 100px;">
                 </a>
 
                 <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
                     <li><a href="index.html" class="nav-link px-2 text-white footer-weight">Главная</a></li>
                     <li><a href="order.html" class="nav-link px-2 text-white footer-weight">Оформить заказ</a></li>
                     <li><a href="contacts.html" class="nav-link px-2 text-white footer-weight">Контакты</a></li>
-                    <li><a href="portfolio.html" class="nav-link px-2 text-white footer-weight">Портфолио</a></li>
+                    <li><a href="catalog.html" class="nav-link px-2 text-white footer-weight">Каталог</a></li>
+                    <!-- <li><a href="portfolio.html" class="nav-link px-2 text-white footer-weight">Портфолио</a></li> -->
                     <li><a href="about.html" class="nav-link px-2 text-white footer-weight">О нас</a></li>
                 </ul>
 
@@ -131,8 +132,8 @@
     </header>
 
     <main>
-        <h1 class="my-h1 py-5">Каталог дизайнов</h1>
-        <section class="album py-5 ">
+        <h1 class="my-h1 pt-5">Каталог дизайнов</h1>
+        <!-- <section class="album py-5 ">
             <div class="container">
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
                     
@@ -198,6 +199,492 @@
 
                 </div>
             </div>
+        </section> -->
+
+        <section class="album catalog py-5">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-3">
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/tropic.webp" class="card-img-top collage-img" alt="Тропический йогурт" itemprop="image">
+                            <div class="card-body">
+                                <h2 itemprop="name">Тропический йогурт</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Кокосовый бисквит</li>
+                                    <li>Манговая начинка</li>
+                                    <li>Кокосовый мусс</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1900</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/banan.jpg" class="card-img-top collage-img" alt="Банан-карамель" itemprop="image">
+                            <div class="card-body">
+                                <h2 itemprop="name">Банан-карамель</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Банановый бисквит</li>
+                                    <li>Бананово-манговое карамельное конфи</li>
+                                    <li>Крем-чиз с вареной сгущенкой</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/lomtic.webp" class="card-img-top collage-img" alt="Молочный ломтик" itemprop="image">
+                            <div class="card-body">
+                                <h2 itemprop="name">Молочный ломтик</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадный бисквит</li>
+                                    <li>Ванильный мусс</li>
+                                    <li>Шоколадный мусс</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/trichocolate.jpg" class="card-img-top collage-img" alt="Три шоколада" itemprop="image">
+                            <div class="card-body">
+                                <h2 itemprop="name">Три шоколада</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадный бисквит</li>
+                                    <li>Мусс на основе белого, молочного и темного шоколада</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/crembrule.jpg" class="card-img-top collage-img" alt="Шоколад / крем брюле" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Шоколад / крем брюле</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадные коржи</li>
+                                    <li>Сливочный крем брюле</li>
+                                    <li>Карамель</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/rafaello.webp" class="card-img-top collage-img" alt="Начинка Рафаэлло" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Начинка Рафаэлло</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Воздушный кокосовый бисквит</li>
+                                    <li>Хрустящее пралине</li>
+                                    <li>Крем кокосовый на сливках</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1900</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/caramelgirl.jpg" class="card-img-top collage-img" alt="Начинка карамельная девочка" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Карамельная девочка</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Молочные коржи с добавлением вареной сгущенки</li>
+                                    <li>Крем карамельный</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1900</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/malinafistashko.jpg" class="card-img-top collage-img" alt="Малина-фисташка" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Малина-фисташка</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Фисташковый бисквит</li>
+                                    <li>Малиновая начинка</li>
+                                    <li>Фисташковый крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/morcov.jpg" class="card-img-top collage-img" alt="Морковный" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Морковный</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Морковный бисквит с кокосовой стружкой и грецким орехом</li>
+                                    <li>Апельсиновый курд</li>
+                                    <li>Сметанно-сырный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/strawberry.jpg" class="card-img-top collage-img" alt="Клубничный пломбир" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Клубничный пломбир</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Ванильный бисквит</li>
+                                    <li>Клубничная начинка</li>
+                                    <li>Клубничный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1600</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/malina.jpg" class="card-img-top collage-img" alt="Малиновый" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Малиновый</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Ванильный бисквит</li>
+                                    <li>Малиновая начинка</li>
+                                    <li>Малиновый крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1600</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/cherrychocolate.jpg" class="card-img-top collage-img" alt="Шоколад-Вишня" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Шоколад-Вишня</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадный бисквит</li>
+                                    <li>Вишневая начинка</li>
+                                    <li>Сметанно-шоколадный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/limefistashko.jpg" class="card-img-top collage-img" alt="Лайм-фисташка" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Лайм-фисташка</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Лаймовый бисквит</li>
+                                    <li>Лаймовый крем</li>
+                                    <li>Фисташковый крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>2500</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/oreo.jpg" class="card-img-top collage-img" alt="Орео с чизкейком" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Орео</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадный бисквит</li>
+                                    <li>Ванильный чизкейк с кусочками орео</li>
+                                    <li>Крем-чиз с крошкой орео</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>2400</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/chernika.webp" class="card-img-top collage-img" alt="Черничный пломбир" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Черничный пломбир</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Ванильный бисквит</li>
+                                    <li>Черничное конфи</li>
+                                    <li>Черничный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1700</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/maklinomstrawberry.jpg" class="card-img-top collage-img" alt="Маковый с лимонным курдом и клубничным конфи" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Маковый с лимоном</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Маковый бисквит</li>
+                                    <li>Лимонный курд</li>
+                                    <li>Клубничное конфи и крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/milkgorl.jpg" class="card-img-top collage-img" alt="Молочная девочка" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Молочная девочка</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Ванильный бисквит</li>
+                                    <li>Нежные коржи на сгущенном молоке</li>
+                                    <li>Сливочный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/medovic.webp" class="card-img-top collage-img" alt="Медовый" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Медовый</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Медовый бисквит</li>
+                                    <li>Брусничное кули / карамель</li>
+                                    <li>Сметанно-сливочный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1700</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/red.jpg" class="card-img-top collage-img" alt="Красный бархат" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Красный бархат</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадный бисквит</li>
+                                    <li>Клубничная начинка</li>
+                                    <li>Крем-чиз</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1700</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/funducchocolate.webp" class="card-img-top collage-img" alt="Фундук-Шоколад" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Фундук-Шоколад</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Фундучный бисквит</li>
+                                    <li>Шоколадный крем</li>
+                                    <li>Фундучный ганаш, хрустящий слой</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1850</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/caramelmedovic.jpg" class="card-img-top collage-img" alt="Мед-карамель" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Мед-карамель</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Медовый бисквит</li>
+                                    <li>Карамель</li>
+                                    <li>Крем на маскарпоне</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1850</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/snickers.jpg" class="card-img-top collage-img" alt="Сникерс" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Сникерс</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Шоколадный бисквит</li>
+                                    <li>Карамель</li>
+                                    <li>Соленый арахис</li>
+                                    <li>Крем-чиз</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1850</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/pinacolada.webp" class="card-img-top collage-img" alt="Пина Колада" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Пина Колада</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Кокосовый бисквит</li>
+                                    <li>Ананасовое конфи</li>
+                                    <li>Легкий сливочный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1900</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/tiramicu.webp" class="card-img-top collage-img" alt="Тирамису" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Тирамису</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Савоярди, пропитанные кофе</li>
+                                    <li>Крем на основе маскарпоне</li>
+                                    <li>Какао-порошок</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>2100</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/saltcaramel.webp" class="card-img-top collage-img" alt="Соленая карамель" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Соленая карамель</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Ванильный бисквит</li>
+                                    <li>Соленая карамель</li>
+                                    <li>Крем-чиз</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1800</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/booblegum.webp" class="card-img-top collage-img" alt="Баблгам" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Баблгам</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Яркий ванильный бисквит</li>
+                                    <li>Крем со вкусом жвачки</li>
+                                    <li>Разноцветная посыпка</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1850</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/coffee.webp" class="card-img-top collage-img" alt="Кофе-Бейлис" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Кофе-Бейлис</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Кофейный бисквит</li>
+                                    <li>Сливочный крем с ликером «Бейлис»</li>
+                                    <li>Шоколадный ганаш</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1950</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="card shadow-sm" itemscope itemtype="https://schema.org/Product">
+                            <img src="img/erlgray.jpg" class="card-img-top collage-img" alt="Эрл Грей-Лимон" itemprop="image" loading="lazy">
+                            <div class="card-body">
+                                <h2 itemprop="name">Эрл Грей-Лимон</h2>
+                                <ul class="card-text" itemprop="description">
+                                    <li>Бисквит с чаем Эрл Грей</li>
+                                    <li>Лимонный курд</li>
+                                    <li>Легкий сливочный крем</li>
+                                </ul>
+                                <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                    <strong>1900</strong> ₽/кг
+                                </div>
+                            </div>
+                            </article>
+                        </div>
+
+                </div>
+                <a class="btn float-end py-4" href="portfolio.html">Примеры работ >></a>
+     
+            </div>
+        
         </section>
     </main>
 

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, nofollow">
     <meta name="description" content="Вдохновляйтесь нашими работами! Галерея дизайнов бенто-тортов: милые надписи, яркий декор и стильный минимализм. Выберите идеальный вариант для себя.">
     <meta property="og:title" content="Бенто торты. Портфолио">
     <meta property="og:description" content="Галерея дизайнов бенто-тортов: милые надписи, яркий декор и стильный минимализм. Выберите идеальный вариант для себя.">
@@ -12,7 +12,9 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="portfolio.html">
     <meta property="og:locale" content="ru_RU">
+    
     <title>Бенто торты | Портфолио</title>
+    <link rel="canonical" href="catalog.html">
     <link rel="icon" href="img/icon.ico.png">
     <link rel="canonical" href="portfolio.html">
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -41,15 +43,17 @@
         <div class="container">
             <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
 
-                <a href="index.html" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
-                    <img src="img/icon.ico.png" alt="Логотип" class="logo">
+                <a href="index.html" class="d-flex me-3 align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                    <img src="img/icon.ico.png" alt="Логотип" class="logo" srcset="">
+                    <img src="img/Douceur_cropped.png" alt="Логотип" class="logo" style="width: 100px;">
                 </a>
 
                 <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
                     <li><a href="index.html" class="nav-link px-2 text-white footer-weight">Главная</a></li>
                     <li><a href="order.html" class="nav-link px-2 text-white footer-weight">Оформить заказ</a></li>
                     <li><a href="contacts.html" class="nav-link px-2 text-white footer-weight">Контакты</a></li>
-                    <li><a href="portfolio.html" class="nav-link px-2 text-white footer-weight">Портфолио</a></li>
+                    <li><a href="catalog.html" class="nav-link px-2 text-white footer-weight">Каталог</a></li>
+                    <!-- <li><a href="portfolio.html" class="nav-link px-2 text-white footer-weight">Портфолио</a></li> -->
                     <li><a href="about.html" class="nav-link px-2 text-white footer-weight">О нас</a></li>
                 </ul>
 
@@ -62,7 +66,7 @@
     </header>
 
     <main>
-        <h1 class="my-h1 py-5">Портфолио</h1>
+        <h1 class="my-h1 pt-5">Портфолио</h1>
         <section class="album py-5" aria-label="Галерея работ">
             <div class="container" >
 
@@ -171,9 +175,11 @@
                         </div>
                     </div>
                 </div>
-
+                <a class="btn float-end py-3" href="catalog.html">Перейти в каталог >></a>
             </div>
+            
         </section>
+        
     </main>
 
     <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top container" itemscope itemtype="https://schema.org/Organization">
