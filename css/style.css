@@ -184,12 +184,15 @@ h1, h2, h3, h4, h5, h6, p, a {
     width: 100%;
 }
 
-.my-form-chech label{
-    color: #5D4037 !important;
+.my-faq-card {
+    border-color: #E6D5C3;
 }
-
-.my-form-chech label:hover{
-    color: #5D4037 !important;
+.my-faq-card .card-header {
+    background-color: #E6D5C3;
+    border-bottom: 1px solid #d5c1ac;
+}
+.my-faq-card .card-body p {
+    line-height: 1.6;
 }
 
 img {

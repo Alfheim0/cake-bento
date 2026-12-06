@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /js/
+Disallow: /fonts/
+
+Sitemap: https://alfheim0.github.io/cake-bento/sitemap.xml

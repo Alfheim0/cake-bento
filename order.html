@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/bootstrap.bundle.min.js"></script>
 
-    <script type="application/ld+json">
+    <script type="application/ld-json">
         {
             "@context": "https://schema.org",
             "@type": "WebPage",
@@ -141,21 +141,23 @@
         <section class="my-submit-form">
             <div class="container">
                 <div class="row g-5">
-                    <h3 class="mb-1">Форма связи для заказа</h3>
-                    <form class="needs-validation" novalidate id="orderForm">
+                    <h3 class="mb-1">Форма связи</h3>
+                    <form id="orderForm" class="needs-validation" novalidate>
                         <div class="row g-3">
                             <div class="col-sm-6">
                                 <label for="firstName" class="form-label">Ваше имя *</label>
                                 <input type="text" class="form-control" id="firstName" placeholder="Женя" required>
-                                <div class="invalid-feedback">Пожалуйста, укажите ваше имя.</div>
+                                <div class="invalid-feedback">
+                                    Пожалуйста, укажите ваше имя.
+                                </div>
                             </div>
-
                             <div class="col-sm-6">
                                 <label for="phone" class="form-label">Телефон для связи *</label>
                                 <input type="tel" class="form-control" id="phone" placeholder="+7 (123) 123-45-66" required>
-                                <div class="invalid-feedback">Пожалуйста, укажите номер телефона.</div>
+                                <div class="invalid-feedback">
+                                    Пожалуйста, укажите номер телефона.
+                                </div>
                             </div>
-
                             <div class="col-12">
                                 <label for="address" class="form-label">Адрес получателя <span class="text-muted">(необязательно)</span></label>
                                 <input type="text" class="form-control" id="address" placeholder="ул. Ленина 5">
@@ -163,11 +165,13 @@
                         </div>
 
                         <div class="form-check text-start my-3">
-                            <input class="form-check-input" type="checkbox" value="agree" id="agreeCheck" required>
-                            <label class="form-check-label my-form-chech" for="agreeCheck">
-                                Я согласен(а) с <a href="#" class="text-decoration-underline" data-bs-toggle="modal" data-bs-target="#privacyModal">политикой конфиденциальности</a> и даю согласие на обработку персональных данных. *
+                            <input class="form-check-input" type="checkbox" value="" id="agreePolicy" required>
+                            <label class="form-check-label" for="agreePolicy">
+                                Я согласен(на) с <a href="#" id="openPrivacy" class="text-decoration-underline">политикой конфиденциальности</a> и даю согласие на обработку персональных данных.
                             </label>
-                            <div class="invalid-feedback">Необходимо согласие на обработку данных.</div>
+                            <div class="invalid-feedback">
+                                Необходимо согласие с политикой конфиденциальности.
+                            </div>
                         </div>
 
                         <hr class="my-4">
@@ -176,45 +180,12 @@
                 </div>
             </div>
         </section>
-
-        <!-- Модальное окно -->
-        <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-                <div class="modal-content rounded-4 shadow">
-                    <div class="modal-body p-5 text-center">
-                        <h2 class="fw-bold mb-3" id="successModalLabel">Заявка отправлена!</h2>
-                        <p class="mb-2">Спасибо, <strong id="modalName"></strong>!</p>
-                        <p class="mb-2">Мы получили ваш номер: <strong id="modalPhone"></strong></p>
-                        <p class="mb-4">Наш менеджер свяжется с вами в ближайшее время.</p>
-                        <button type="button" class="btn btn-lg my-btn w-100" data-bs-dismiss="modal">Хорошо</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered modal-lg">
-                <div class="modal-content rounded-4 shadow">
-                    <div class="modal-header">
-                        <h2 class="modal-title fs-5" id="privacyModalLabel">Политика конфиденциальности</h2>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>Мы уважаем вашу приватность. Ваши персональные данные (имя и телефон) используются исключительно для связи с вами по поводу заказа и не передаются третьим лицам.</p>
-                        <p>Отправляя форму, вы соглашаетесь на обработку персональных данных в соответствии с Федеральным законом № 152-ФЗ «О персональных данных».</p>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn my-btn" data-bs-dismiss="modal">Понятно</button>
-                    </div>
-                </div>
-            </div>
-        </div>
     </main>
 
     <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top container" itemscope itemtype="https://schema.org/Organization">
         <p class="col-md-4 mb-0 ">
             © 2026 <span itemprop="name">Бенто торты</span><br>
-            Номер телефона: <a href="tel:+7914228667" class="footer-weight"><span itemprop="telephone">+7 (914) 22-86-67</span></a> <br>
+            Номер телефона: <a href="tel:+78122286667" class="footer-weight"><span itemprop="telephone">+7 (812) 228-66-67</span></a> <br>
             Почта: <a href="mailto:cakethebestSPB@gmail.com" class="footer-weight"><span itemprop="email">cakethebestSPB@gmail.com</span></a>
         </p> 
         
