@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <meta name="description" content="Мы — уютная кондитерская в СПб, создающая бенто-торты вручную. Только свежие продукты, проверенные рецепты и любовь к своему делу в каждом кусочке.">
+    <meta name="description"
+        content="Мы — уютная кондитерская в СПб, создающая бенто-торты вручную. Только свежие продукты, проверенные рецепты и любовь к своему делу в каждом кусочке.">
     <meta property="og:title" content="Бенто торты. О нас">
     <meta property="og:description" content="Уютная кондитерская в СПб, создающая бенто-торты вручную.">
     <meta property="og:image" content="img/about.webp">
@@ -21,20 +22,30 @@
     <link rel="stylesheet" href="css/carousel.css">
     <script src="js/bootstrap.bundle.min.js"></script>
 
-    <script type="application/ld-json">
+    <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "AboutPage",
-            "name": "О нас — Кондитерская Бенто торты",
-            "description": "История нашей уютной кондитерской в Санкт-Петербурге. Мы печем бенто-торты вручную с любовью к деталям.",
+            "name": "О нашей кондитерской в Санкт-Петербурге — Бенто торты",
+            "description": "История домашней кондитерской подруг Ани и Маши в Санкт-Петербурге. С 2023 года готовим свежие бенто-торты вручную из натуральных ингредиентов без заменителей.",
             "url": "https://alfheim0.github.io/cake-bento/about.html",
             "mainEntity": {
-                "@type": "Organization",
+                "@type": "Bakery",
                 "name": "Бенто торты",
-                "description": "Уютная домашняя кондитерская в СПб, создающая бенто-торты вручную."
+                "description": "Домашняя кондитерская в центре Санкт-Петербурга. Бенто-торты с индивидуальным дизайном из натуральных ингредиентов в день заказа.",
+                "foundingDate": "2023",
+                "telephone": "+7 (812) 228-66-67",
+                "email": "cakethebestSPB@gmail.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Санкт-Петербург",
+                    "streetAddress": "Загородный проспект, 11, улица Рубинштейна, 40 лит А",
+                    "addressCountry": "RU"
+                }
             }
         }
     </script>
+
 </head>
 
 <body>
@@ -42,7 +53,8 @@
         <div class="container">
             <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
 
-                <a href="index.html" class="d-flex me-3 align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                <a href="index.html"
+                    class="d-flex me-3 align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
                     <img src="img/icon.webp" alt="Логотип" class="logo" srcset="">
                     <img src="img/Douceur_cropped.webp" alt="Логотип" class="logo" style="width: 100px;">
                 </a>
@@ -74,12 +86,15 @@
                         itemprop="image" loading="lazy">
                 </div>
                 <div class="col-lg-6">
-                    
+
                     <p class="lead mb-3" itemprop="description">
-                        Мы — Аня и Маша, две подруги из Петербурга. С 2023 года мы превратили любовь к десертам в уютную студию в центре города и приготовили уже более 1 500 бенто-тортов для ваших праздников.
+                        Мы — Аня и Маша, две подруги из Петербурга. С 2023 года мы превратили любовь к десертам в уютную
+                        студию в центре города и приготовили уже более 1 500 бенто-тортов для ваших праздников.
                     </p>
                     <p class="mb-4" itemprop="address" itemscope itemtype="https://schema.org">
-                        Наша студия находится в <span itemprop="addressLocality">Санкт-Петербурге</span>, в 5 минутах от метро «Достоевская». Каждый торт мы собираем вручную в день заказа, чтобы вы получили максимально свежий десерт.
+                        Наша студия находится в <span itemprop="addressLocality">Санкт-Петербурге</span>, в 5 минутах от
+                        метро «Достоевская». Каждый торт мы собираем вручную в день заказа, чтобы вы получили
+                        максимально свежий десерт.
                     </p>
                     <div class="d-grid gap-2 d-md-flex justify-content-md-start">
                         <a href="catalog.html" class="btn my-btn">Выбрать начинку</a>
@@ -93,14 +108,18 @@
 
             <div class="row featurette my-featurette align-items-center">
                 <div class="col-md-7">
-                    <h2 class="featurette-heading fw-normal lh-1 mb-3">Натуральный состав без заменителей. <span class="text-body-secondary">Только проверенные продукты.</span></h2>
+                    <h2 class="featurette-heading fw-normal lh-1 mb-3">Натуральный состав без заменителей. <span
+                            class="text-body-secondary">Только проверенные продукты.</span></h2>
                     <p class="lead">
-                        Мы не используем растительные сливки, маргарин, готовые порошковые смеси и консерванты. В основе наших кремов — натуральный творожный сыр без ЗМЖ, фермерское сливочное масло 82,5% и сливки 33%, а для начинок мы варим конфи из спелых ягод и используем бельгийский шоколад.
+                        Мы не используем растительные сливки, маргарин, готовые порошковые смеси и консерванты. В основе
+                        наших кремов — натуральный творожный сыр без ЗМЖ, фермерское сливочное масло 82,5% и сливки 33%,
+                        а для начинок мы варим конфи из спелых ягод и используем бельгийский шоколад.
                     </p>
                 </div>
                 <div class="col-md-5">
                     <img src="img/klubnika.webp" class="featurette-image img-fluid mx-auto shadow-sm"
-                        alt="Натуральные ингредиенты для бенто-тортов: свежая клубника, бельгийский шоколад и сливочный сыр" loading="lazy">
+                        alt="Натуральные ингредиенты для бенто-тортов: свежая клубника, бельгийский шоколад и сливочный сыр"
+                        loading="lazy">
                 </div>
             </div>
 
@@ -108,40 +127,124 @@
 
             <div class="row featurette my-featurette align-items-center">
                 <div class="col-md-7 order-md-2">
-                    <h2 class="featurette-heading fw-normal lh-1 mb-3">Свежесть в день заказа и полная безопасность. <span class="text-body-secondary">Работаем официально.</span></h2>
+                    <h2 class="featurette-heading fw-normal lh-1 mb-3">Свежесть в день заказа и полная безопасность.
+                        <span class="text-body-secondary">Работаем официально.</span></h2>
                     <p class="lead">
-                        У нас нет замороженных заготовок: каждый торт печётся и оформляется строго под вашу дату (срочные заказы доставляем по СПб за 3 часа). Мы работаем в статусе самозанятых, выдаём официальные чеки и имеем действующие медицинские книжки. В комплект к каждому торту бесплатно входят ланч-бокс, свечка, ложечка и крафт-пакет.
+                        У нас нет замороженных заготовок: каждый торт печётся и оформляется строго под вашу дату
+                        (срочные заказы доставляем по СПб за 3 часа). Мы работаем в статусе самозанятых, выдаём
+                        официальные чеки и имеем действующие медицинские книжки. В комплект к каждому торту бесплатно
+                        входят ланч-бокс, свечка, ложечка и крафт-пакет.
                     </p>
                 </div>
                 <div class="col-md-5 order-md-1">
                     <img src="img/lunchbox_cropped.webp" class="featurette-image img-fluid mx-auto shadow-sm"
-                        alt="Подарочная упаковка бенто-торта в ланч-бокс со свечкой, ложечкой и атласной лентой" loading="lazy">
+                        alt="Подарочная упаковка бенто-торта в ланч-бокс со свечкой, ложечкой и атласной лентой"
+                        loading="lazy">
                 </div>
             </div>
 
         </section>
 
+        <section class="container my-5">
+            <h2 class="text-center mb-4">Отзывы наших клиентов</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <div class="col">
+                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org">
+                        <div class="card-header py-3 d-flex justify-content-between align-items-center">
+                            <strong itemprop="author" itemscope itemtype="https://schema.org">
+                                <span itemprop="name">Екатерина Мизулина</span>
+                            </strong>
+                        </div>
+                        <div class="card-body bg-white">
+                            <p class="card-text" itemprop="reviewBody">
+                                Заказывала бенто «Банан-карамель» мужу на годовщину. Доставили ровно через 2,5 часа к дому.
+                                 Надпись аккуратная, бисквит очень нежный и не приторный!
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0 text-muted small" itemprop="itemReviewed" itemscope
+                            itemtype="https://schema.org">
+                            Вкус: <span itemprop="name">Банан-карамель (Классика)</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org">
+                        <div class="card-header py-3 d-flex justify-content-between align-items-center">
+                            <strong itemprop="author" itemscope itemtype="https://schema.org">
+                                <span itemprop="name">Дмитрий К.</span>
+                            </strong>
+                        </div>
+                        <div class="card-body bg-white">
+                            <p class="card-text" itemprop="reviewBody">
+                                Брали «Классика+» с начинкой «Три шоколада» на день рождения коллеги. В комплекте были и
+                                свечка, и ложечка, и красивый пакет — ничего докупать не пришлось.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0 text-muted small" itemprop="itemReviewed" itemscope
+                            itemtype="https://schema.org">
+                            Вкус: <span itemprop="name">Три шоколада (Классика+)</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org">
+                        <div class="card-header py-3 d-flex justify-content-between align-items-center">
+                            <strong itemprop="author" itemscope itemtype="https://schema.org">
+                                <span itemprop="name">Аноним</span>
+                            </strong>
+                        </div>
+                        <div class="card-body bg-white">
+                            <p class="card-text" itemprop="reviewBody">
+                                Очень выручили со срочным заказом день в день! Сделали точный рисунок по моему референсу
+                                из Pinterest, «Тропический йогурт» просто восторг.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0 text-muted small" itemprop="itemReviewed" itemscope
+                            itemtype="https://schema.org">
+                            Вкус: <span itemprop="name">Тропический йогурт (Классика)</span>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
     </main>
 
-    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top container" itemscope itemtype="https://schema.org/Organization">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top container" itemscope
+        itemtype="https://schema.org/Organization">
         <p class="col-md-4 mb-0 text-body-secondary">
             © 2026 <span itemprop="name">Бенто торты</span><br>
-            Номер телефона: <a href="tel:+78122286667" class="footer-weight"><span itemprop="telephone">+7 (812) 228-66-67</span></a> <br>
-            Почта: <a href="mailto:cakethebestSPB@gmail.com" class="footer-weight"><span itemprop="email">cakethebestSPB@gmail.com</span></a>
-        </p> 
-        
-        <a href="index.html" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="На главную"> 
-            <img src="img/icon.webp" alt="Логотип Бенто торты" class="logo" itemprop="logo"> 
+            Номер телефона: <a href="tel:+78122286667" class="footer-weight"><span itemprop="telephone">+7 (812)
+                    228-66-67</span></a> <br>
+            Почта: <a href="mailto:cakethebestSPB@gmail.com" class="footer-weight"><span
+                    itemprop="email">cakethebestSPB@gmail.com</span></a>
+        </p>
+
+        <a href="index.html"
+            class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+            aria-label="На главную">
+            <img src="img/icon.webp" alt="Логотип Бенто торты" class="logo" itemprop="logo">
         </a>
-        
+
         <ul class="nav col-md-3 justify-content-end">
-            <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary footer-weight">Главная</a></li>
-            <li class="nav-item"><a href="order.html" class="nav-link px-2 text-body-secondary footer-weight">Оформить заказ</a></li>
-            <li class="nav-item"><a href="contacts.html" class="nav-link px-2 text-body-secondary footer-weight">Контакты</a></li>
+            <li class="nav-item"><a href="index.html"
+                    class="nav-link px-2 text-body-secondary footer-weight">Главная</a></li>
+            <li class="nav-item"><a href="order.html" class="nav-link px-2 text-body-secondary footer-weight">Оформить
+                    заказ</a></li>
+            <li class="nav-item"><a href="contacts.html"
+                    class="nav-link px-2 text-body-secondary footer-weight">Контакты</a></li>
             <!-- <li class="nav-item"><a href="portfolio.html" class="nav-link px-2 text-body-secondary footer-weight">Портфолио</a></li> -->
-            <li class="nav-item"><a href="catalog.html" class="nav-link px-2 text-body-secondary footer-weight">Каталог</a></li>
-            <li class="nav-item"><a href="about.html" class="nav-link px-2 text-body-secondary footer-weight">О нас</a></li>
-            <li class="nav-item"><a href="faq.html" class="nav-link px-2 text-body-secondary footer-weight">FAQ's</a></li>
+            <li class="nav-item"><a href="catalog.html"
+                    class="nav-link px-2 text-body-secondary footer-weight">Каталог</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link px-2 text-body-secondary footer-weight">О нас</a>
+            </li>
+            <li class="nav-item"><a href="faq.html" class="nav-link px-2 text-body-secondary footer-weight">Частые
+                    вопросы</a></li>
         </ul>
     </footer>
 
