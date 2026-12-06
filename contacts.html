@@ -21,23 +21,52 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/bootstrap.bundle.min.js"></script>
 
-    <script type="application/ld-json">
+    <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "ContactPage",
-            "name": "Контакты кондитерской",
-            "description": "Адрес, телефон, соцсети и график работы кондитерской бенто-тортов в Санкт-Петербурге.",
+            "name": "Контакты — Кондитерская Бенто торты",
+            "description": "Контакты домашней кондитерской бенто-тортов в Санкт-Петербурге: телефон, график приёма заказов, ссылки на ВКонтакте и Telegram, адрес у метро «Достоевская».",
             "url": "https://alfheim0.github.io/cake-bento/contacts.html",
             "mainEntity": {
                 "@type": "Bakery",
                 "name": "Бенто торты",
-                "telephone": "+78122286667",
+                "url": "https://alfheim0.github.io/cake-bento/contacts.html",
+                "telephone": "+7 (812) 228-66-67",
                 "email": "cakethebestSPB@gmail.com",
                 "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Санкт-Петербург",
-                "addressCountry": "RU"
-                }
+                    "@type": "PostalAddress",
+                    "addressLocality": "Санкт-Петербург",
+                    "streetAddress": "Загородный проспект, 11, улица Рубинштейна, 40 лит А",
+                    "addressCountry": "RU"
+                },
+                "openingHoursSpecification": [
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "opens": "10:00",
+                        "closes": "20:00"
+                    },
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": [
+                            "Saturday",
+                            "Sunday"
+                        ],
+                        "opens": "11:00",
+                        "closes": "18:00"
+                    }
+                ],
+                "sameAs": [
+                    "https://vk.ru",
+                    "https://t.me"
+                ]
             }
         }
     </script>
