@@ -7,14 +7,14 @@
     <meta name="robots" content="index, follow">
     <meta name="description"
         content="Мы — уютная кондитерская в СПб, создающая бенто-торты вручную. Только свежие продукты, проверенные рецепты и любовь к своему делу в каждом кусочке.">
-    <meta property="og:title" content="Бенто торты. О нас">
+    <meta property="og:title" content="Douceur. О нас">
     <meta property="og:description" content="Уютная кондитерская в СПб, создающая бенто-торты вручную.">
     <meta property="og:image" content="img/about.webp">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://alfheim0.github.io/cake-bento/about.html">
+    <meta property="og:url" content="https://alfheim0.github.io/cake-bento/img/icon.webp">
     <meta property="og:locale" content="ru_RU">
     <title>Douceur | О нашей кондитерской бенто-тортов в Санкт-Петербурге</title>
-    <link rel="icon" href="img/icon.png">
+    <link rel="icon" href="img/icon.webp">
     <link rel="canonical" href="https://alfheim0.github.io/cake-bento/about.html">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/headers.css">
@@ -26,13 +26,15 @@
         {
             "@context": "https://schema.org",
             "@type": "AboutPage",
-            "name": "О нашей кондитерской в Санкт-Петербурге — Бенто торты",
+            "name": "О нашей кондитерской в Санкт-Петербурге — Douceur",
             "description": "История домашней кондитерской подруг Ани и Маши в Санкт-Петербурге. С 2023 года готовим свежие бенто-торты вручную из натуральных ингредиентов без заменителей.",
             "url": "https://alfheim0.github.io/cake-bento/about.html",
+            "image": "https://alfheim0.github.io/cake-bento/img/icon.webp",
             "mainEntity": {
                 "@type": "Bakery",
-                "name": "Бенто торты",
+                "name": "Douceur",
                 "description": "Домашняя кондитерская в центре Санкт-Петербурга. Бенто-торты с индивидуальным дизайном из натуральных ингредиентов в день заказа.",
+                "image": "https://alfheim0.github.io/cake-bento/img/icon.webp",
                 "foundingDate": "2023",
                 "telephone": "+7 (812) 228-66-67",
                 "email": "cakethebestSPB@gmail.com",
@@ -41,7 +43,17 @@
                     "addressLocality": "Санкт-Петербург",
                     "streetAddress": "Загородный проспект, 11, улица Рубинштейна, 40 лит А",
                     "addressCountry": "RU"
-                }
+                },
+                "founder": [
+                    {
+                        "@type": "Person",
+                        "name": "Аня"
+                    },
+                    {
+                        "@type": "Person",
+                        "name": "Маша"
+                    }
+                ]
             }
         }
     </script>
@@ -55,7 +67,7 @@
 
                 <a href="index.html"
                     class="d-flex me-3 align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
-                    <img src="img/icon.webp" alt="Логотип" class="logo">
+                    <img src="img/icon.webp" alt="Логотип Douceur" class="logo">
                     <img src="img/Douceur_cropped.webp" alt="Логотип" class="logo" style="width: 100px;">
                 </a>
 
@@ -80,29 +92,45 @@
         </div>
     </header>
 
-    <main>
-        <h1 class=" my-h1 py-5" itemprop="name">О нашей кондитерской в Санкт-Петербурге</h1>
-        <section class="container col-xxl-8 " itemscope itemtype="https://schema.org">
-            <div class="row flex-lg-row-reverse align-items-center g-5 py-4">
-                <div class="col-10 col-sm-8 col-lg-6">
-                    <img src="img/about.webp" class="d-block mx-lg-auto img-fluid shadow-sm"
-                        alt="Аня и Маша — основательницы домашней кондитерской бенто-тортов в Санкт-Петербурге"
-                        itemprop="image" loading="lazy">
-                </div>
-                <div class="col-lg-6">
-
-                    <p class="lead mb-3" itemprop="description">
-                        Мы — Аня и Маша, две подруги из Петербурга. С 2023 года мы превратили любовь к десертам в уютную
-                        студию в центре города и приготовили уже более 1 500 бенто-тортов для ваших праздников.
-                    </p>
-                    <p class="mb-4" itemprop="address" itemscope itemtype="https://schema.org">
-                        Наша студия находится в <span itemprop="addressLocality">Санкт-Петербурге</span>, в 5 минутах от
-                        метро «Достоевская». Каждый торт мы собираем вручную в день заказа, чтобы вы получили
-                        максимально свежий десерт.
-                    </p>
-                    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-                        <a href="catalog.html" class="btn my-btn">Выбрать начинку</a>
-                        <a href="portfolio.html" class="btn btn-outline-secondary px-4">Примеры работ</a>
+    <main itemscope itemtype="https://schema.org/AboutPage">
+        <section class="container col-xxl-8" itemscope itemtype="https://schema.org/AboutPage">
+            <h1 class="my-h1 py-5" itemprop="name">О нашей кондитерской в Санкт-Петербурге</h1>
+            
+            <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Bakery">
+                <div class="row flex-lg-row-reverse align-items-center g-5 py-4">
+                    <div class="col-10 col-sm-8 col-lg-6">
+                        <img src="img/about.webp" 
+                            class="d-block mx-lg-auto img-fluid shadow-sm"
+                            alt="Аня и Маша — основательницы домашней кондитерской бенто-тортов в Санкт-Петербурге"
+                            itemprop="image" 
+                            loading="lazy">
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="lead mb-3" itemprop="description">
+                            Мы — Аня и Маша, две подруги из Петербурга. С 2023 года мы превратили любовь к десертам 
+                            в уютную студию в центре города и приготовили уже более 1 500 бенто-тортов для ваших праздников.
+                        </p>
+                        <p class="mb-4">
+                            Наша студия находится в 
+                            <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                                <span itemprop="addressLocality">Санкт-Петербурге</span>, 
+                                в 5 минутах от метро «Достоевская».
+                            </span>
+                            Каждый торт мы собираем вручную в день заказа, чтобы вы получили максимально свежий десерт.
+                        </p>
+                        <p class="mb-4">
+                            Основательницы: 
+                            <span itemprop="founder" itemscope itemtype="https://schema.org/Person">
+                                <span itemprop="name">Аня</span>
+                            </span> и 
+                            <span itemprop="founder" itemscope itemtype="https://schema.org/Person">
+                                <span itemprop="name">Маша</span>
+                            </span>
+                        </p>
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                            <a href="catalog.html" class="btn my-btn">Выбрать начинку</a>
+                            <a href="portfolio.html" class="btn btn-outline-secondary px-4">Примеры работ</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -154,9 +182,9 @@
             <div class="row row-cols-1 row-cols-md-3 g-4">
 
                 <div class="col">
-                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org">
+                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org/Review">
                         <div class="card-header py-3 d-flex justify-content-between align-items-center">
-                            <strong itemprop="author" itemscope itemtype="https://schema.org">
+                            <strong itemprop="author" itemscope itemtype="https://schema.org/Person">
                                 <span itemprop="name">Екатерина М.</span>
                             </strong>
                         </div>
@@ -167,16 +195,16 @@
                             </p>
                         </div>
                         <div class="card-footer bg-white border-0 text-muted small" itemprop="itemReviewed" itemscope
-                            itemtype="https://schema.org">
+                            itemtype="https://schema.org/Product">
                             Вкус: <span itemprop="name">Банан-карамель (Классика)</span>
                         </div>
                     </article>
                 </div>
 
                 <div class="col">
-                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org">
+                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org/Review">
                         <div class="card-header py-3 d-flex justify-content-between align-items-center">
-                            <strong itemprop="author" itemscope itemtype="https://schema.org">
+                            <strong itemprop="author" itemscope itemtype="https://schema.org/Person">
                                 <span itemprop="name">Дмитрий К.</span>
                             </strong>
                         </div>
@@ -187,16 +215,16 @@
                             </p>
                         </div>
                         <div class="card-footer bg-white border-0 text-muted small" itemprop="itemReviewed" itemscope
-                            itemtype="https://schema.org">
+                            itemtype="https://schema.org/Product">
                             Вкус: <span itemprop="name">Три шоколада (Классика+)</span>
                         </div>
                     </article>
                 </div>
 
                 <div class="col">
-                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org">
+                    <article class="card h-100 shadow-sm rounded-3 my-faq-card" itemscope itemtype="https://schema.org/Review">
                         <div class="card-header py-3 d-flex justify-content-between align-items-center">
-                            <strong itemprop="author" itemscope itemtype="https://schema.org">
+                            <strong itemprop="author" itemscope itemtype="https://schema.org/Person">
                                 <span itemprop="name">Аноним</span>
                             </strong>
                         </div>
@@ -207,7 +235,7 @@
                             </p>
                         </div>
                         <div class="card-footer bg-white border-0 text-muted small" itemprop="itemReviewed" itemscope
-                            itemtype="https://schema.org">
+                            itemtype="https://schema.org/Product">
                             Вкус: <span itemprop="name">Тропический йогурт (Классика)</span>
                         </div>
                     </article>
@@ -222,7 +250,7 @@
     <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top container" itemscope
         itemtype="https://schema.org/Organization">
         <p class="col-md-4 mb-0 text-body-secondary">
-            © 2026 <span itemprop="name">Бенто торты</span><br>
+            © 2026 <span itemprop="name">Douceur</span><br>
             Номер телефона: <a href="tel:+78122286667" class="footer-weight"><span itemprop="telephone">+7 (812)
                     228-66-67</span></a> <br>
             Почта: <a href="mailto:cakethebestSPB@gmail.com" class="footer-weight"><span
@@ -232,7 +260,8 @@
         <a href="index.html"
             class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
             aria-label="На главную">
-            <img src="img/icon.webp" alt="Логотип Бенто торты" class="logo" itemprop="logo">
+            <img src="img/icon.webp" alt="Логотип Douceur" class="logo" itemprop="logo">
+            <img src="img/Douceur_cropped.webp" alt="Логотип" class="logo" style="width: 100px;">
         </a>
 
         <ul class="nav col-md-3 justify-content-end">
