@@ -1,0 +1,7 @@
+главная https://alfheim0.github.io/cake-bento/index.html
+оформить заказ https://alfheim0.github.io/cake-bento/order.html
+контакты https://alfheim0.github.io/cake-bento/order.html
+каталог https://alfheim0.github.io/cake-bento/catalog.html
+о нас https://alfheim0.github.io/cake-bento/about.html
+портфолио https://alfheim0.github.io/cake-bento/portfolio.html
+faq https://alfheim0.github.io/cake-bento/faq.html

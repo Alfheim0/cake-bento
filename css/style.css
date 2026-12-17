@@ -295,6 +295,8 @@ h3, .fs-2 {
 
 /*               АДАПТИВНОСТЬ */
 
+.my-img-feauters{}
+
 @media (min-width: 992px) {
     header.my-header .d-flex > div:last-child {
         -webkit-box-pack: start;
